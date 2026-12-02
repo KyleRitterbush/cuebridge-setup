@@ -1,0 +1,17 @@
+{
+  "client_id": "https://cuebridge.krvideoproductions.com/client.json",
+  "client_name": "CueBridge",
+  "application_type": "native",
+  "redirect_uris": [
+    "http://127.0.0.1:48763/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid offline_access"
+}
